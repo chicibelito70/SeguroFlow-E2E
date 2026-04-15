@@ -150,6 +150,3 @@ Esta prueba técnica me permitió demostrar habilidades en:
 - Arquitectura de Page Object Model
 - Configuración de Playwright
 - TypeScript para mayor robustez
-
-El proyecto está listo para ser ejecutado y puede servir como base para expandir las pruebas de automatización en el sitio de Unit.</content>
-<parameter name="filePath">c:\Users\chici\Documents\proyects\pruebatecnica\README.md
